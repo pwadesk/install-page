@@ -1,0 +1,13 @@
+{
+  "name": "@pwadesk/install-page",
+  "version": "0.1.0",
+  "description": "Generate an honest PWA install page: one-tap install on Android, a jump out of in-app browsers, an iOS guide. No backend, no store look-alike.",
+  "license": "MIT",
+  "type": "module",
+  "bin": { "pwadesk-install-page": "bin/pwadesk-install-page.js" },
+  "exports": "./src/build.js",
+  "files": ["bin", "src"],
+  "engines": { "node": ">=18.3" },
+  "scripts": { "test": "node --test" },
+  "keywords": ["pwa", "install", "a2hs", "beforeinstallprompt", "in-app-browser"]
+}
